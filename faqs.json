@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its readable syntax and wide use in web development, data science, automation, and AI."
+  },
+  {
+    "question": "How do I install Python?",
+    "answer": "Download the installer from python.org for your operating system and run it. On macOS you can also install it via Homebrew with 'brew install python3'."
+  },
+  {
+    "question": "What is a virtual environment and why should I use one?",
+    "answer": "A virtual environment is an isolated Python environment that keeps a project's dependencies separate from other projects and the system Python. Create one with 'python3 -m venv venv' and activate it before installing packages."
+  },
+  {
+    "question": "How do I install a package with pip?",
+    "answer": "Run 'pip install package-name' in your terminal, ideally inside an activated virtual environment."
+  },
+  {
+    "question": "What is the difference between a list and a tuple?",
+    "answer": "Lists are mutable (can be changed after creation) and use square brackets, e.g. [1, 2, 3]. Tuples are immutable and use parentheses, e.g. (1, 2, 3)."
+  },
+  {
+    "question": "What is a dictionary in Python?",
+    "answer": "A dictionary is an unordered collection of key-value pairs, defined with curly braces, e.g. {'name': 'Alice', 'age': 30}. Keys must be unique and hashable."
+  },
+  {
+    "question": "How do I handle exceptions in Python?",
+    "answer": "Use a try/except block: wrap the risky code in 'try', and handle errors in one or more 'except' clauses. You can also use 'finally' for cleanup code that always runs."
+  },
+  {
+    "question": "What is the difference between '==' and 'is'?",
+    "answer": "'==' compares values for equality, while 'is' checks whether two variables point to the exact same object in memory."
+  },
+  {
+    "question": "How do I read a file in Python?",
+    "answer": "Use the 'with open(\\\"filename.txt\\\") as f:' context manager and call f.read(), f.readline(), or iterate over f to get lines. The 'with' block automatically closes the file."
+  },
+  {
+    "question": "What is a list comprehension?",
+    "answer": "A list comprehension is a concise way to build a list, e.g. '[x*x for x in range(10)]' creates a list of squares. It combines a for-loop and an expression in one line."
+  },
+  {
+    "question": "What is the difference between a function and a method?",
+    "answer": "A function is a standalone block of reusable code defined with 'def'. A method is a function that belongs to an object/class and is called using dot notation, e.g. 'my_list.append(5)'."
+  },
+  {
+    "question": "How do I define a class in Python?",
+    "answer": "Use the 'class' keyword, e.g. 'class Dog:' followed by an indented block. Define an '__init__' method to set up instance attributes and other methods for behavior."
+  },
+  {
+    "question": "What are *args and **kwargs?",
+    "answer": "'*args' lets a function accept any number of positional arguments as a tuple. '**kwargs' lets it accept any number of keyword arguments as a dictionary."
+  },
+  {
+    "question": "How do I format strings in Python?",
+    "answer": "The most common modern way is f-strings, e.g. f'Hello, {name}!'. You can also use the .format() method or the older % operator."
+  },
+  {
+    "question": "What is PEP 8?",
+    "answer": "PEP 8 is Python's official style guide. It covers naming conventions, indentation (4 spaces), line length, and other conventions to keep code consistent and readable."
+  },
+  {
+    "question": "How do I install Jupyter Notebook?",
+    "answer": "Run 'pip install notebook', then start it with 'jupyter notebook' in your terminal. It will open in your default web browser."
+  },
+  {
+    "question": "What is the Global Interpreter Lock (GIL)?",
+    "answer": "The GIL is a mutex in CPython that allows only one thread to execute Python bytecode at a time, which limits true parallelism for CPU-bound multithreaded code. Use multiprocessing for CPU-bound parallelism instead."
+  },
+  {
+    "question": "How do I debug a Python program?",
+    "answer": "You can use print statements, the built-in 'pdb' debugger (import pdb; pdb.set_trace()), or an IDE's visual debugger such as the ones in VS Code or PyCharm."
+  },
+  {
+    "question": "What is the difference between Python 2 and Python 3?",
+    "answer": "Python 3 is the actively maintained version with features like proper Unicode strings by default, print() as a function, and improved integer division semantics. Python 2 reached end-of-life in January 2020."
+  },
+  {
+    "question": "How do I install multiple packages at once?",
+    "answer": "List them in a 'requirements.txt' file (one per line) and run 'pip install -r requirements.txt'."
+  }
+]
